@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sejarah Semester 2 Dalam Genggaman</title>
+<style>
+:root{--bg:#f6f7fb;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--card:#fff;--blue:#1e3a8a;--teal:#0f766e;--shadow:0 12px 30px rgba(15,23,42,.08)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top left,rgba(30,58,138,.14),transparent 35%),radial-gradient(circle at top right,rgba(15,118,110,.12),transparent 30%),var(--bg);color:var(--ink)}
+.wrap{max-width:1220px;margin:auto;padding:22px}
+.hero{background:linear-gradient(135deg,#102a61,#1e3a8a 50%,#0f766e);color:white;border-radius:28px;padding:34px 30px;box-shadow:var(--shadow)}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:14px}
+h1{font-size:clamp(30px,5vw,56px);line-height:1.02;text-transform:uppercase;margin:0;letter-spacing:-1px}
+.hero p{max-width:820px;font-size:17px;line-height:1.55;color:rgba(255,255,255,.92)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;position:sticky;top:0;z-index:3;background:rgba(246,247,251,.93);backdrop-filter:blur(10px);padding:14px 0;margin:8px 0}
+.tab{border:1px solid var(--line);background:white;padding:12px 18px;border-radius:999px;font-weight:800;cursor:pointer}
+.tab.active{background:var(--blue);color:white;border-color:var(--blue)}
+.panel{display:none}.panel.active{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.stat{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.num{font-size:34px;font-weight:900;color:var(--blue);line-height:1}.label{color:var(--muted);font-size:14px;margin-top:8px}
+.progress{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;margin:18px 0;box-shadow:var(--shadow)}
+.bar{height:12px;background:#eef2f7;border-radius:999px;overflow:hidden;margin-top:10px}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--teal))}
+.note{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;border-radius:20px;padding:18px;line-height:1.55;box-shadow:var(--shadow)}
+.tools{display:grid;grid-template-columns:1fr auto;gap:12px;margin:18px 0}
+.search{padding:15px 16px;border:1px solid var(--line);border-radius:16px;font-size:16px}
+.btn{border:0;background:var(--teal);color:white;font-weight:800;padding:12px 16px;border-radius:16px;cursor:pointer}
+.btn.gray{background:#6b7280}.btn.blue{background:var(--blue);width:100%;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 34px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;justify-content:space-between}
+.thumb{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#f1f5f9;cursor:pointer;display:block}
+.row{display:flex;gap:10px;align-items:flex-start;margin-top:10px}
+.no{width:38px;height:38px;display:grid;place-items:center;border-radius:14px;background:#eef2ff;color:var(--blue);font-weight:900;flex:0 0 auto}
+.title{font-size:15px;font-weight:900;line-height:1.3;text-transform:uppercase}
+.meta{font-size:12px;color:var(--muted);margin-top:6px}
+.check{display:flex;align-items:center;gap:10px;border-top:1px dashed var(--line);padding-top:10px;color:var(--muted);font-size:14px}.check input{width:18px;height:18px}
+.modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.88);z-index:20;padding:14px;overflow:auto}
+.modal.active{display:block}.box{max-width:980px;margin:18px auto;background:white;border-radius:24px;overflow:hidden}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.mtitle{font-weight:900;color:var(--blue);text-transform:uppercase;line-height:1.3}.close{width:42px;height:42px;border:0;border-radius:999px;background:#111827;color:white;font-size:22px;font-weight:900;cursor:pointer}
+.body{background:#f8fafc;padding:14px}.body img{width:100%;height:auto;display:block;border-radius:16px;background:white}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px 0 6px}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:1fr}.tools{grid-template-columns:1fr}}@media(max-width:560px){.wrap{padding:14px}.hero{padding:26px 20px;border-radius:22px}.grid{grid-template-columns:1fr}.tab{flex:1}.box{margin:8px auto;border-radius:18px}}
+@media print{.tabs,.tools,.btn,.check,.modal{display:none!important}.panel{display:block!important}.hero,.stat,.progress,.card,.note{box-shadow:none}.grid{grid-template-columns:repeat(2,1fr)}.thumb{height:auto;aspect-ratio:auto;object-fit:contain}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<div class="badge">PAPAN PEMUKA ULANG KAJI STPM</div>
+<h1>Sejarah Semester 2<br>Dalam Genggaman</h1>
+<p>Menu interaktif nota bergambar mengikut topik. Klik kad untuk membuka nota dalam paparan besar.</p>
+</section>
+
+<nav class="tabs">
+<button class="tab active" onclick="openTab('utama',this)">Utama</button>
+<button class="tab" onclick="openTab('tema1',this)">Tema 1</button>
+</nav>
+
+<section id="utama" class="panel active">
+<div class="stats">
+<div class="stat"><div class="num" id="total">16</div><div class="label">Topik Tema 1 tersedia</div></div>
+<div class="stat"><div class="num">16</div><div class="label">Nota bergambar dimasukkan</div></div>
+<div class="stat"><div class="num" id="done">0</div><div class="label">Topik ditanda siap</div></div>
+</div>
+<div class="progress"><b>Perkembangan ulang kaji Tema 1</b><div class="bar"><div class="fill" id="fill"></div></div><p id="pct" style="color:var(--muted);margin:10px 0 0">0% siap</p></div>
+<div class="note"><b>Cara guna:</b> buka tab <b>Tema 1</b>, klik gambar atau butang <b>Lihat Nota</b>, kemudian tanda <b>Siap belajar</b> selepas ulang kaji.</div>
+</section>
+
+<section id="tema1" class="panel">
+<div class="tools">
+<input class="search" id="q" type="search" placeholder="Cari topik Tema 1..." oninput="filterCards()">
+<button class="btn gray" onclick="resetProgress()">Reset Siap</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<footer>Sejarah Semester 2 Dalam Genggaman • Papan Pemuka Nota Bergambar</footer>
+</main>
+
+<div class="modal" id="modal" onclick="bgClose(event)">
+<div class="box">
+<div class="head"><div class="mtitle" id="mtitle">Nota</div><button class="close" onclick="closeNote()">×</button></div>
+<div class="body"><img id="mimg" src="" alt="Nota Sejarah"></div>
+</div>
+</div>
+
+<script>
+const topics = ["Ciri-ciri Masyarakat Arab Jahiliah", "Ciri Negatif Masyarakat Jahiliah", "Ketamadunan Arab Jahiliah", "Ciri-ciri Masyarakat Islam", "Kepentingan Piagam Madinah", "Peranan Piagam Madinah", "Kaedah Pemilihan Khalifah Khulafa al-Rasyidin", "Sumbangan Khalifah Abu Bakar", "Sumbangan Khalifah Umar al-Khattab", "Sumbangan Khalifah Uthman", "Sumbangan Khalifah Ali", "Faktor Penyebaran Islam ke China", "Teori Kedatangan Islam ke China", "Kesan Pembukaan Wilayah Balkan", "Hubungan Turki Uthmaniyyah dengan Johor", "Hubungan Turki Uthmaniyyah dengan Acheh"];
+const images = ["https://i.ibb.co/Zz2fsnD2/1.png", "https://i.ibb.co/fd06wDJz/2.png", "https://i.ibb.co/Hf5G3zBJ/3.png", "https://i.ibb.co/S4x6D2Qb/4.png", "https://i.ibb.co/WWYdRDh3/5.png", "https://i.ibb.co/j986BcX4/6.png", "https://i.ibb.co/q34RfvtQ/7.png", "https://i.ibb.co/wNnddg1g/8.png", "https://i.ibb.co/HDCJKdPN/9.png", "https://i.ibb.co/Tqp9gFN1/10.png", "https://i.ibb.co/6CVp6Fc/11.png", "https://i.ibb.co/4RypVt8q/12.png", "https://i.ibb.co/xqJJ092m/13.png", "https://i.ibb.co/KjMkm8d2/14.png", "https://i.ibb.co/kVr3P7mt/15.png", "https://i.ibb.co/9SG2WwC/16.png"];
+const grid = document.getElementById('grid');
+
+function render(){
+ grid.innerHTML='';
+ topics.forEach((t,i)=>{
+  const checked = localStorage.getItem('sej2_'+i)==='true'?'checked':'';
+  const c=document.createElement('article');
+  c.className='card';
+  c.dataset.topic=t.toLowerCase();
+  c.innerHTML=`
+  <div>
+    <img class="thumb" src="${images[i]}" alt="Nota ${i+1}" loading="lazy" onclick="openNote(${i})">
+    <div class="row"><div class="no">${i+1}</div><div><div class="title">${t}</div><div class="meta">Tema 1 • Nota bergambar ${i+1}</div></div></div>
+    <button class="btn blue" onclick="openNote(${i})">Lihat Nota</button>
+  </div>
+  <label class="check"><input type="checkbox" ${checked} onchange="save(${i},this.checked)">Siap belajar</label>`;
+  grid.appendChild(c);
+ });
+ update();
+}
+function openTab(id,btn){
+ document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+ document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+ document.getElementById(id).classList.add('active'); btn.classList.add('active');
+}
+function openNote(i){
+ document.getElementById('mtitle').textContent=(i+1)+'. '+topics[i];
+ document.getElementById('mimg').src=images[i];
+ document.getElementById('mimg').alt=topics[i];
+ document.getElementById('modal').classList.add('active');
+ document.body.style.overflow='hidden';
+}
+function closeNote(){document.getElementById('modal').classList.remove('active');document.body.style.overflow=''}
+function bgClose(e){if(e.target.id==='modal')closeNote()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNote()});
+function save(i,v){localStorage.setItem('sej2_'+i,v);update()}
+function update(){
+ const d=topics.filter((_,i)=>localStorage.getItem('sej2_'+i)==='true').length;
+ const p=Math.round(d/topics.length*100);
+ document.getElementById('done').textContent=d;document.getElementById('fill').style.width=p+'%';document.getElementById('pct').textContent=p+'% siap';document.getElementById('total').textContent=topics.length;
+}
+function resetProgress(){if(confirm('Reset semua tanda Siap belajar?')){topics.forEach((_,i)=>localStorage.removeItem('sej2_'+i));render()}}
+function filterCards(){const q=document.getElementById('q').value.toLowerCase().trim();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.topic.includes(q)?'flex':'none')}
+render();
+</script>
+</body>
+</html>
